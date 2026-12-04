@@ -50,6 +50,12 @@ jobs:
       - name: Run tests and generate coverage
         run: make coverage
 
+      - name: smoke test
+        run: |
+          PORT=8080 APP_ENV=ci node tools/server.js &
+          curl --fail --silent --retry 5 --retry-connrefused --retry-delay 1 \
+            http://localhost:8080/health
+
       - name: Upload coverage artifact
         uses: actions/upload-artifact@v4
         with:
