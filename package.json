@@ -23,7 +23,8 @@
     "README.md"
   ],
   "dependencies": {
-    "markdown-it": "^15.0.3"
+    "markdown-it": "^15.0.3",
+    "pg": "^8.23.1"
   },
   "repository": {
     "type": "git",
