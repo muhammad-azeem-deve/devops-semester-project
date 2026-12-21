@@ -18,3 +18,5 @@ out/
 
 # Test coverage reports
 coverage/
+
+.env
