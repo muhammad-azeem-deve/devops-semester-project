@@ -1,5 +1,4 @@
 # proxy -> app (one or more copies) -> db. Password comes from .env.
-# this
 services:
   proxy:
     image: nginx:1.29-alpine
