@@ -19,4 +19,6 @@ out/
 # Test coverage reports
 coverage/
 
-.env
+# local environment files: they hold passwords
+.env*
+!.env.example
